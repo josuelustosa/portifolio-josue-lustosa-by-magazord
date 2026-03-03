@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+  <title>Josué Lustosa | Desenvolvedor Front-end</title>
+
+  <link
+    rel="stylesheet"
+    href="./src/styles/variables.css"
+  >
+  <link
+    rel="stylesheet"
+    href="./src/styles/global.css"
+  >
+</head>
+
+<body>
+  <header>
+    <nav>
+      <div id="header-brand">
+        <img
+          id="header-logo"
+          src="./assets/images/logo-josue-lustosa.png"
+          alt="Logo Porfólio Josué Lustosa"
+          title="Logo Porfólio Josué Lustosa"
+        />
+
+        <span id="header-title">/ Desenvolvedor Front-end</span>
+      </div>
+
+      <!-- Links âncora com ID da section -->
+      <ul id="header-links">
+        <li>
+          <a href="#sobre-mim">Sobre Mim</a>
+        </li>
+        <li>
+          <a href="#experiencias-e-skills">Experiências & Skills</a>
+        </li>
+        <li>
+          <a href="#projetos">Projetos</a>
+        </li>
+        <li>
+          <a href="#fale-comigo">Fale comigo</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="container">
+    <!-- Seção: Apresentação (Hero) -->
+    <section
+      id="sobre-mim"
+      aria-labelledby="hero-title"
+    >
+      <figure>
+        <img
+          class="hero-image"
+          src="./assets/images/foto-principal-josue-lustosa.png"
+          alt="Foto principal de Josué Lustosa"
+          title="Foto principal de Josué Lustosa"
+        />
+      </figure>
+
+      <article>
+        <header>
+          <h1 id="hero-title">Josué Lustosa</h1>
+          <h2>Desenvolvedor Front-end</h2>
+        </header>
+
+        <div class="hero-description">
+          <p>Hello World! &#128075;</p>
+          <p>
+            Sou Bacharel em Sistemas de Informação &#127891; formado em 2021 pela UNINORTE. Atuo como Desenvolvedor
+            Front-End &#127912; há +3 anos, criando aplicações web modernas, escaláveis e centradas no usuário
+            com React, TypeScript e Next.js.
+          </p>
+          <p>
+            Geralmente estou aprendendo algo novo ou centralizando uma div. Curto futebol &#9917; (muito), games &#127918; e sou apaixonado pela [minha]
+            Amazônia
+            &#128154;.
+          </p>
+        </div>
+
+        <nav
+          class="hero-actions"
+          aria-label="Ações da apresentação"
+        >
+          <a
+            class="btn btn-primary"
+            role="button"
+            href="./assets/docs/curriculo-josue-lustosa-desenvolvedor-front-end.pdf"
+            download="curriculo-josue-lustosa-desenvolvedor-front-end.pdf"
+          >
+            Baixar Currículo
+          </a>
+          <a
+            class="btn btn-outline"
+            role="button"
+            href="#experiencias-e-skills"
+          >
+            Vamos nos conhecer+
+          </a>
+        </nav>
+      </article>
+    </section>
+
+    <!-- Seção: Experiência Profissional -->
+    <section id="experiencias-e-skills">
+      <header class="experiencias-e-skills-header">
+        <h2>Experiências & Skills</h2>
+        <p>Vivência profissional e principais competências técnicas.</p>
+      </header>
+
+      <!-- Bloco de Experiências -->
+      <div class="experiencias">
+        <article class="experiencias-container">
+          <header>
+            <h3>Desenvolvedor Front-End</h3>
+            <p>
+              Nux Company, São Paulo/SP (Remoto)
+              <br>
+              10/2025 — 01/2026
+            </p>
+          </header>
+
+          <ul class="experiencias-list">
+            <li>
+              Desenvolvimento end-to-end de um sistema de gestão de usuários com integração a API financeira, atuando desde a configuração inicial do projeto até a entrega das funcionalidades.
+            </li>
+            <li>
+              Estruturação de projeto React com Vite, Typescript e TailwindCSS, utilizando arquitetura inspirada em microfront-end, visando organização, manutenção e escalabilidade do código.
+            </li>
+            <li>
+              Implementação e adaptação de Design System com componentes reutilizáveis, integração com APIs REST e aplicação de boas práticas de versionamento com Git.
+            </li>
+          </ul>
+        </article>
+
+        <article class="experiencias-container">
+          <header>
+            <h3>Desenvolvedor Front-End Jr</h3>
+            <p>
+              TecToy SA, Manaus/AM
+              <br>
+              05/2022 — 02/2024
+            </p>
+          </header>
+
+          <ul class="experiencias-list">
+            <li>
+              Desenvolvimento e aprimoramento de interfaces para gerenciamento de equipamentos e dispositivos móveis (MDM), com foco em consistência visual, desempenho e experiência do usuário (UX).
+            </li>
+            <li>
+              Implementação de interfaces escaláveis utilizando React e Material UI, com uso e adaptação de Design Systems e componentes reutilizáveis.
+            </li>
+            <li>
+              Integração das interfaces com APIs Node.js, aplicação de boas práticas de versionamento (GitFlow) e organização das atividades em ambiente ágil (Scrum) com Jira.
+            </li>
+            <li>
+              Organização de código com base em princípios de Clean Architecture, promovendo separação de responsabilidades e facilidade de manutenção.
+            </li>
+          </ul>
+        </article>
+
+        <article class="experiencias-container">
+          <header>
+            <h3>Estagiário de Desenvolvimento Web</h3>
+            <p>
+              TRE Amazonas, Manaus/AM
+              <br>
+              03/2020 — 12/2021
+            </p>
+          </header>
+
+          <ul class="experiencias-list">
+            <li>
+              Contribuição na manutenção de sistemas web e apoio a projetos com jQuery, Bootstrap, PHP, Java com Spring Boot e Tomcat, além de versionamento com GitLab.
+            </li>
+            <li>
+              Auxiliar em consultas no Oracle SQL Developer para embasamento de dados e implementação de melhoria na interface visual das 60 zonas eleitorais do estado do Amazonas, atualmente em uso
+              no portal oficial do órgão.
+            </li>
+          </ul>
+        </article>
+      </div>
+
+      <!-- Bloco de Skills -->
+      <aside class="skills">
+        <!-- <h3>Principais Skills</h3> -->
+        <!-- As tecnologias serão representadas por Badges -->
+
+        <ul class="skills-badges">
+          <li>&#129521; HTML</li>
+          <li>&#127912; CSS</li>
+          <li>&#129504; JavaScript</li>
+          <li>&#129513; TypeScript</li>
+          <li>&#9883;&#65039; React</li>
+          <li>&#128640; Next.js</li>
+          <li>&#128293; Vite</li>
+          <li>&#129520; Material UI</li>
+          <li>&#128133; Styled Components</li>
+          <li>&#127788;&#65039; Tailwind CSS</li>
+          <li>&#127959;&#65039; Bootstrap</li>
+          <li>&#128994; Vue</li>
+          <li>&#127344;&#65039; Angular</li>
+          <li>&#127919; Figma</li>
+          <li>&#128279; APIs Rest</li>
+          <li>&#127794; Node.js</li>
+          <li>&#128642; Express</li>
+          <li>&#128218; Swagger</li>
+          <li>&#128031; Docker</li>
+          <li>&#x2615;&#xFE0F; Java</li>
+          <li>&#127793; Spring Boot</li>
+          <li>&#127807; Git &amp; GitFlow</li>
+          <li>&#128025; GitHub</li>
+          <li>&#129418; GitLab</li>
+          <li>&#9729;&#65039; Azure DevOps</li>
+          <li>&#128396;&#65039; UI/UX</li>
+          <li>&#128260; Metodologia Ágil</li>
+          <li>&#127945; Scrum</li>
+          <li>&#128203; Kanban</li>
+          <li>&#127915; Jira</li>
+        </ul>
+      </aside>
+    </section>
+    <hr>
+
+    <!-- Seção: Projetos -->
+    <section id="projetos">
+      <h2>Projetos</h2>
+      <!--
+        As sub-seções de Projetos abaixo são organizadas por Article,
+        pois tratam-se de conteúdo independente e autossuficiente
+      -->
+    </section>
+    <hr>
+
+    <!-- Seção: Fale comigo -->
+    <section id="fale-comigo">
+      <h2>Fale comigo</h2>
+      <!-- Conteúdo de contatos -->
+    </section>
+  </main>
+
+  <footer>
+    2026 &copy; Josué Lustosa. Todos os direitos reservados.
+    <br>
+    Feito em aproximadamente 02 dias, 48 horas e 2.880 minutos.
+  </footer>
+</body>
+
+</html>

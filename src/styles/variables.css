@@ -1,0 +1,27 @@
+:root {
+  /* ===== Colors ===== */
+  --bg-color: #121212;
+  --bg-elevated-color: #0c0c0c;
+  --bg-black: #000000;
+  --bg-secondary-color: #aaaaaa;
+
+  --text-color: #ffffff;
+  --text-secondary-color: #aaaaaa;
+  --text-black: #000000;
+
+  --primary-color: #fe5626;
+  --hover-primary-color: #ff7954;
+
+  /* ===== Typography ===== */
+  --font-family-base: "Courier New", Courier, monospace;
+  --font-size-base: 16px;
+  --line-height-base: 1.6;
+
+  /* ===== Spacing ===== */
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 2rem;
+
+  /* ===== Layout ===== */
+  --container-max-width: 60rem;
+}
