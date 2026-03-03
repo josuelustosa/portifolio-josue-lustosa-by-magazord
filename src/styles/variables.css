@@ -24,4 +24,12 @@
 
   /* ===== Layout ===== */
   --container-max-width: 60rem;
+
+  /* ===== Sections ===== */
+  --section-spacing-y-sm: 4rem;
+  --section-spacing-y-md: 6rem;
+  --section-spacing-y-lg: 8rem;
+
+  /* --section-spacing-t: 4rem; */
+  /* --section-spacing-b: 4rem; */
 }
