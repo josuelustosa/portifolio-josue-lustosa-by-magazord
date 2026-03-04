@@ -10,17 +10,28 @@ Para o atendimento aos objetivos propostos, os seguintes critérios técnicos se
 - Aplicação consistente e adequada de estilos utilizando CSS.
 
 ## Estrutura do projeto
-O projeto consiste no desenvolvimento de uma Landing Page, caracterizada como uma aplicação de página única (Single Page), contendo todas as seções necessárias organizadas de forma sequencial no mesmo documento HTML. A estrutura poderia seguir o padrão proposto abaixo:
+O projeto consiste no desenvolvimento de uma Landing Page, caracterizada como uma aplicação de página única (Single Page), contendo todas as seções necessárias organizadas de forma sequencial no mesmo documento HTML.
+
+### Padrão proposto 
+A estrutura da página de perfil pessoal pode seguir o padrão abaixo:
 
 ![alt](./assets/images/exemplo-interface.jpg)
 
-### Seções da Landing Page
-1) Header (Menu de Navegação)
+### Seções da Página de Perfil desenvolvida
+1) Header - Menu de Navegação (oculto em dispositivos menores)
 2) Apresentação (Hero)
 3) Experiências Profissionais & Skills (Badges)
 4) Projetos
 5) Fale comigo
 6) Footer (Rodapé)
+
+### Interface da Página de Perfil finalizada
+- Estrutura semântica do HTML de um único arquivo.
+- Estruta do CSS distribuída em 2 arquivos: variáveis (Design Tokens) e estilizações globais.
+- Estrutura organizada de páginas e arquivos.
+- Design resposivo aplicado com Media queries (CSS).
+
+![alt](./assets/images/pagina-finalizada-interface.png)
 
 <br>
 
