@@ -33,7 +33,7 @@ h1,
 h2,
 h3 {
   margin-bottom: var(--spacing-md);
-  line-height: 1rem;
+  line-height: 2rem;
 }
 
 h1 {
@@ -214,6 +214,12 @@ body:has(#fale-comigo:target) #header-links a[href="#fale-comigo"] {
 .experiencias-container .experiencias-list {
   font-size: var(--font-size-base);
   list-style: square;
+  list-style-position: outside;
+  padding-inline-start: 1.25rem;
+}
+
+.experiencias-container .experiencias-list li {
+  padding-inline-start: 0.25rem;
 }
 
 .experiencias-container .experiencias-list li::marker {
@@ -394,6 +400,100 @@ section#projetos {
   grid-column: 2;
   color: var(--text-secondary-color);
   font-size: 0.875rem;
+}
+
+/* --------------------------------------------------------- */
+/* Design Responsivo */
+
+/* Tablet */
+@media (max-width: 1023px) {
+  header nav {
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: var(--spacing-sm);
+    padding-top: var(--spacing-sm);
+    padding-bottom: var(--spacing-sm);
+  }
+
+  #header-brand {
+    margin: auto;
+  }
+
+  /* Remove o menu de navegação */
+  #header-links {
+    display: none;
+  }
+
+  #sobre-mim {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: var(--spacing-lg);
+  }
+
+  .hero-image {
+    margin-right: 0;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    width: 50%;
+
+    margin: auto;
+  }
+
+  .hero-actions .btn {
+    text-align: center;
+  }
+
+  .experiencias-container,
+  .projetos-grid,
+  .contact-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+  h1 {
+    line-height: 2rem;
+  }
+
+  header nav {
+    padding-left: var(--spacing-md);
+    padding-right: var(--spacing-md);
+  }
+
+  #header-brand {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #header-title {
+    margin-left: 0;
+    text-align: center;
+    font-size: 0.875rem;
+  }
+
+  .hero-image {
+    width: 100%;
+    max-width: 18.75rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero-actions .btn {
+    text-align: center;
+  }
+
+  aside.skills,
+  .contact-card {
+    padding: var(--spacing-md);
+  }
 }
 
 /* --------------------------------------------------------- */
