@@ -343,12 +343,65 @@ section#projetos {
 
 /* --------------------------------------------------------- */
 
+/* Section: Fale comigo */
+
+#fale-comigo {
+  margin: var(--section-spacing-y-sm) auto;
+}
+
+.contact-cards {
+  display: grid;
+  grid-template-columns: repeat(
+    3,
+    minmax(0, 1fr)
+  ); /* Ao aplicar responsividade, alterar repeat por 1 */
+  gap: var(--spacing-md);
+}
+
+.contact-card {
+  display: grid;
+  grid-template-columns: 2rem 1fr;
+  align-items: start;
+  gap: var(--spacing-lg);
+  border: 0.0625rem solid var(--primary-color);
+  border-radius: var(--spacing-sm);
+  padding: var(--spacing-md) var(--spacing-md);
+}
+
+.contact-card img {
+  display: block;
+}
+
+.contact-card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.contact-card-link {
+  color: var(--primary-color);
+  text-decoration: none;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.contact-card-helper {
+  color: var(--text-secondary-color);
+  font-size: 0.875rem;
+}
+
+.contact-card-helper {
+  grid-column: 2;
+  color: var(--text-secondary-color);
+  font-size: 0.875rem;
+}
+
+/* --------------------------------------------------------- */
+
 /* Footer */
 
 footer.main-footer {
-  /* max-width: var(--container-max-width); */
-  margin: 0 auto;
-  padding: var(--spacing-md);
+  padding: var(--spacing-lg);
 
   text-align: center;
 
